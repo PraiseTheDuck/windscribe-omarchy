@@ -9,7 +9,7 @@ This is not the official desktop app. I installed Omarchy, wanted the VPN on the
 ## Install
 
 ```bash
-omarchy plugin add https://github.com/yegors/windscribe-omarchy.git --enable
+omarchy plugin add https://github.com/PraiseTheDuck/windscribe-omarchy.git --enable
 ```
 
 Open the Windscribe badge on the bar. If the CLI isn't installed yet, the panel will offer to install it (that step asks for sudo in a floating terminal). Then sign in. Username and password go into Windscribe's own prompt, not into this plugin.
